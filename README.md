@@ -1,6 +1,6 @@
 # Track 1 - Day 27 — AI Team Lab
 
-- **Team:** 3duck
+- **Team:** Team03 — 3duck
 - **Thành viên (3 người):**
   - Lê Thị Thuý — 2A202601381 — Product Lead
   - Trần Thị Kiều Oanh — 2A202601417 — AI & Data Lead
